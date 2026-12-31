@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "695000000000000000000003"
+  },
+  "name": "Dana Sadykova",
+  "email": "dana.sadykova@example.com",
+  "registeredAt": {
+    "$date": "2027-05-20T00:00:00.000Z"
+  }
+}

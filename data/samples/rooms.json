@@ -1,0 +1,18 @@
+{
+  "_id": {
+    "$oid": "695000000000000000000002"
+  },
+  "hotelId": {
+    "$oid": "695000000000000000000001"
+  },
+  "number": "204",
+  "type": "double",
+  "capacity": {
+    "$numberInt": "2"
+  },
+  "nightlyRate": {
+    "$numberDecimal": "26000.00"
+  },
+  "status": "active",
+  "reservedNights": []
+}

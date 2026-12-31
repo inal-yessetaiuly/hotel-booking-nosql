@@ -1,0 +1,18 @@
+{
+  "_id": {
+    "$oid": "695000000000000000000005"
+  },
+  "bookingId": {
+    "$oid": "695000000000000000000004"
+  },
+  "hotelId": {
+    "$oid": "695000000000000000000001"
+  },
+  "rating": {
+    "$numberInt": "5"
+  },
+  "comment": "Quiet room near the river. Check-in was quick.",
+  "createdAt": {
+    "$date": "2027-06-12T00:00:00.000Z"
+  }
+}
