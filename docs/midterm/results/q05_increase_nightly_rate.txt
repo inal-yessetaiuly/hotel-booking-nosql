@@ -1,0 +1,8 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q05_increase_nightly_rate.js
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}

@@ -1,0 +1,6 @@
+$ node data/generate.js
+hotels: 20
+rooms: 600
+guests: 2000
+bookings: 3000
+reviews: 600

@@ -1,0 +1,8 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q08_confirm_booking_batch.js
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('696000000000000000000081'),
+    '1': ObjectId('696000000000000000000082')
+  }
+}

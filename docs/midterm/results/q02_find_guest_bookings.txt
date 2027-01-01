@@ -1,0 +1,53 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q02_find_guest_bookings.js
+[
+  {
+    checkIn: ISODate('2027-06-10T00:00:00.000Z'),
+    checkOut: ISODate('2027-06-11T00:00:00.000Z'),
+    status: 'completed',
+    roomSnapshot: {
+      number: '204',
+      type: 'double',
+      nightlyRate: Decimal128('26000.00')
+    }
+  },
+  {
+    checkIn: ISODate('2027-05-14T00:00:00.000Z'),
+    checkOut: ISODate('2027-05-18T00:00:00.000Z'),
+    status: 'completed',
+    roomSnapshot: {
+      number: '114',
+      type: 'double',
+      nightlyRate: Decimal128('19000.00')
+    }
+  },
+  {
+    checkIn: ISODate('2027-04-30T00:00:00.000Z'),
+    checkOut: ISODate('2027-05-01T00:00:00.000Z'),
+    status: 'completed',
+    roomSnapshot: {
+      number: '111',
+      type: 'double',
+      nightlyRate: Decimal128('32500.00')
+    }
+  },
+  {
+    checkIn: ISODate('2027-04-06T00:00:00.000Z'),
+    checkOut: ISODate('2027-04-09T00:00:00.000Z'),
+    status: 'completed',
+    roomSnapshot: {
+      number: '121',
+      type: 'double',
+      nightlyRate: Decimal128('19500.00')
+    }
+  },
+  {
+    checkIn: ISODate('2027-03-15T00:00:00.000Z'),
+    checkOut: ISODate('2027-03-19T00:00:00.000Z'),
+    status: 'completed',
+    roomSnapshot: {
+      number: '109',
+      type: 'double',
+      nightlyRate: Decimal128('20000.00')
+    }
+  }
+]

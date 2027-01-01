@@ -1,0 +1,31 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q03_follow_hotel_review_reference.js
+{
+  hotel: 'Ishim Terrace Hotel',
+  reviews: [
+    {
+      rating: 5,
+      comment: 'Quiet room near the river. Check-in was quick.',
+      createdAt: ISODate('2027-06-12T00:00:00.000Z')
+    },
+    {
+      rating: 5,
+      comment: 'Good location for a short business trip.',
+      createdAt: ISODate('2027-06-03T00:00:00.000Z')
+    },
+    {
+      rating: 3,
+      comment: 'Good location for a short business trip.',
+      createdAt: ISODate('2027-06-02T00:00:00.000Z')
+    },
+    {
+      rating: 5,
+      comment: 'The room was clean and the staff were helpful.',
+      createdAt: ISODate('2027-05-28T00:00:00.000Z')
+    },
+    {
+      rating: 4,
+      comment: 'The street was a little noisy at night.',
+      createdAt: ISODate('2027-05-28T00:00:00.000Z')
+    }
+  ]
+}

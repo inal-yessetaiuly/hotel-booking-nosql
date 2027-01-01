@@ -1,0 +1,7 @@
+$ mongosh "$MONGODB_URI" --file data/load_insert_many.js
+{
+  rooms: 600,
+  guests: 2000,
+  bookings: 3000,
+  reviews: 600
+}

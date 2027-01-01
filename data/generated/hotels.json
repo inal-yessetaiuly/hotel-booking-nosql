@@ -1,0 +1,1479 @@
+[
+  {
+    "_id": {
+      "$oid": "695000000000000000000001"
+    },
+    "name": "Ishim Terrace Hotel",
+    "city": "Astana",
+    "address": "24 Sarayshyq Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000000005"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet room near the river. Check-in was quick.",
+        "createdAt": {
+          "$date": "2027-06-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028d5"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-06-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002821"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-06-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000285c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002790"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003e9"
+    },
+    "name": "Saryarka Garden Hotel",
+    "city": "Almaty",
+    "address": "12 Dostyk Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002890"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-06-05T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000289a"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000275f"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-30T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028ff"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002797"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003ea"
+    },
+    "name": "Alatau Garden Hotel",
+    "city": "Shymkent",
+    "address": "14 Baitursynuly Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002847"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000277d"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028cd"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-25T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028bc"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-21T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002879"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-21T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003eb"
+    },
+    "name": "Dala Garden Hotel",
+    "city": "Karaganda",
+    "address": "16 Dostyk Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000282f"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-06-05T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002849"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-06-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027fa"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-06-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028fa"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-15T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027bc"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-15T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003ec"
+    },
+    "name": "Yertis Garden Hotel",
+    "city": "Aktau",
+    "address": "18 Saryarka Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027d5"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000282d"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002828"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000274c"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002809"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-20T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003ed"
+    },
+    "name": "Aral Park Hotel",
+    "city": "Astana",
+    "address": "20 Baitursynuly Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002956"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-24T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000285b"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-18T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028de"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028d2"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-04-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000278d"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-27T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003ee"
+    },
+    "name": "Saryarka Park Hotel",
+    "city": "Almaty",
+    "address": "22 Baitursynuly Street",
+    "amenities": [
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000279a"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-06-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002824"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028a9"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-21T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027ec"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-05-08T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000293b"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-23T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003ef"
+    },
+    "name": "Alatau Park Hotel",
+    "city": "Shymkent",
+    "address": "24 Abay Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000290b"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-06-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002920"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000287e"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027b8"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-05-19T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000286b"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f0"
+    },
+    "name": "Dala Park Hotel",
+    "city": "Karaganda",
+    "address": "26 Abay Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027dd"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-06-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002725"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002764"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002712"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-04-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002721"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-04-26T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f1"
+    },
+    "name": "Yertis Park Hotel",
+    "city": "Aktau",
+    "address": "28 Abay Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027ea"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-06-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002940"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000274d"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028df"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002812"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-20T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f2"
+    },
+    "name": "Aral Horizon Hotel",
+    "city": "Astana",
+    "address": "30 Saryarka Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027ff"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027db"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002802"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-04T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027da"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-04-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000287a"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-26T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f3"
+    },
+    "name": "Saryarka Horizon Hotel",
+    "city": "Almaty",
+    "address": "32 Saryarka Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002779"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-30T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002715"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027bf"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028dc"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002810"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-02T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f4"
+    },
+    "name": "Alatau Horizon Hotel",
+    "city": "Shymkent",
+    "address": "34 Dostyk Street",
+    "amenities": [
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028b0"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-06-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002713"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-06-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028f4"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002870"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002950"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-12T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f5"
+    },
+    "name": "Dala Horizon Hotel",
+    "city": "Karaganda",
+    "address": "36 Saryarka Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028db"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-06-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027af"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-19T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000281d"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-04-15T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028c9"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-04-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027b4"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-04-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f6"
+    },
+    "name": "Yertis Horizon Hotel",
+    "city": "Aktau",
+    "address": "38 Dostyk Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002959"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002883"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027f0"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-15T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000287b"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002892"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-09T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f7"
+    },
+    "name": "Aral Terrace Hotel",
+    "city": "Astana",
+    "address": "40 Saryarka Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000294e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-06-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002756"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000283c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-16T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002781"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-04-30T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027fe"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-04-26T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f8"
+    },
+    "name": "Saryarka Terrace Hotel",
+    "city": "Almaty",
+    "address": "42 Abay Avenue",
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027b5"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002860"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-04-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002771"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-04-17T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028f2"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-04-08T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028b3"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-03-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003f9"
+    },
+    "name": "Alatau Terrace Hotel",
+    "city": "Shymkent",
+    "address": "44 Baitursynuly Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028c4"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002962"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002848"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-05-04T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002794"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-04-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002727"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-03-30T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003fa"
+    },
+    "name": "Dala Terrace Hotel",
+    "city": "Karaganda",
+    "address": "46 Abay Avenue",
+    "amenities": [
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002903"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The street was a little noisy at night.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027c9"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002961"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027b6"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location for a short business trip.",
+        "createdAt": {
+          "$date": "2027-05-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002829"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet room and easy check-in.",
+        "createdAt": {
+          "$date": "2027-05-18T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6950000000000000000003fb"
+    },
+    "name": "Yertis Terrace Hotel",
+    "city": "Aktau",
+    "address": "48 Dostyk Street",
+    "amenities": [
+      "Wi-Fi",
+      "Parking"
+    ],
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002832"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Comfortable bed and good parking access.",
+        "createdAt": {
+          "$date": "2027-05-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000027a6"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "6950000000000000000028a0"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Breakfast was fine, but the room felt small.",
+        "createdAt": {
+          "$date": "2027-05-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "69500000000000000000289c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "695000000000000000002787"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "The room was clean and the staff were helpful.",
+        "createdAt": {
+          "$date": "2027-05-08T00:00:00.000Z"
+        }
+      }
+    ]
+  }
+]

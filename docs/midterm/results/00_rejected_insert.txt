@@ -1,0 +1,29 @@
+$ mongosh "$MONGODB_URI" --file schema/reject_invalid_guest.js
+Validation rejected the insert: Document failed validation (code 121)
+{
+  failingDocumentId: ObjectId('6b35e47dd4e98bc18bd223ff'),
+  details: {
+    operatorName: '$jsonSchema',
+    schemaRulesNotSatisfied: [
+      {
+        operatorName: 'properties',
+        propertiesNotSatisfied: [
+          {
+            propertyName: 'registeredAt',
+            details: [
+              {
+                operatorName: 'bsonType',
+                specifiedAs: {
+                  bsonType: 'date'
+                },
+                reason: 'type did not match',
+                consideredValue: '2027-05-20',
+                consideredType: 'string'
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

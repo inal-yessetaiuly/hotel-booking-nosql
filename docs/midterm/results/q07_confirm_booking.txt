@@ -1,0 +1,5 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q07_confirm_booking.js
+{
+  acknowledged: true,
+  insertedId: ObjectId('696000000000000000000007')
+}

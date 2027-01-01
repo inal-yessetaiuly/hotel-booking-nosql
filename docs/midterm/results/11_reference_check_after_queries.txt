@@ -1,0 +1,7 @@
+$ mongosh "$MONGODB_URI" --file data/check_integrity.js
+rooms.hotelId → hotels: 0 orphans
+bookings.roomId → rooms: 0 orphans
+bookings.guestId → guests: 0 orphans
+reviews.bookingId → bookings: 0 orphans
+reviews.hotelId → hotels: 0 orphans
+Preview: all hotel summaries match their five newest canonical reviews.

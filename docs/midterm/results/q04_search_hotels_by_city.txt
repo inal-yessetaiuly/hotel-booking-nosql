@@ -1,0 +1,66 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q04_search_hotels_by_city.js
+[
+  {
+    name: 'Saryarka Garden Hotel',
+    city: 'Almaty',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  },
+  {
+    name: 'Saryarka Horizon Hotel',
+    city: 'Almaty',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  },
+  {
+    name: 'Saryarka Park Hotel',
+    city: 'Almaty',
+    amenities: [
+      'Parking'
+    ]
+  },
+  {
+    name: 'Saryarka Terrace Hotel',
+    city: 'Almaty',
+    amenities: [
+      'Wi-Fi',
+      'Breakfast'
+    ]
+  },
+  {
+    name: 'Aral Horizon Hotel',
+    city: 'Astana',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  },
+  {
+    name: 'Aral Park Hotel',
+    city: 'Astana',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  },
+  {
+    name: 'Aral Terrace Hotel',
+    city: 'Astana',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  },
+  {
+    name: 'Ishim Terrace Hotel',
+    city: 'Astana',
+    amenities: [
+      'Wi-Fi',
+      'Parking'
+    ]
+  }
+]

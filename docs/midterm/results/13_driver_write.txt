@@ -1,0 +1,3 @@
+$ node app/hotel-booking.js raise-rate 27000.00
+Modified rooms: 1
+Room 204 nightly rate: 28000.00 KZT

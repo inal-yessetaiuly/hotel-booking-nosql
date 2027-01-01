@@ -1,0 +1,31 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q01_find_available_rooms.js
+[
+  {
+    _id: ObjectId('695000000000000000000002'),
+    number: '204',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128('26000.00')
+  },
+  {
+    _id: ObjectId('6950000000000000000007dd'),
+    number: '114',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128('29500.00')
+  },
+  {
+    _id: ObjectId('6950000000000000000007d5'),
+    number: '106',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128('30000.00')
+  },
+  {
+    _id: ObjectId('6950000000000000000007d8'),
+    number: '109',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128('30000.00')
+  }
+]

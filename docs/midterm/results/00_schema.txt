@@ -1,0 +1,7 @@
+$ mongosh "$MONGODB_URI" --file schema/create_collections.js
+Created bookings
+Created guests
+Created hotels
+Created reviews
+Created rooms
+bookingId_1

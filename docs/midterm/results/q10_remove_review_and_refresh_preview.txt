@@ -1,0 +1,5 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q10_remove_review_and_refresh_preview.js
+{
+  deletedCount: 1,
+  previewCount: 5
+}

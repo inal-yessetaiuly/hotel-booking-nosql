@@ -1,0 +1,63 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q06_exclude_unavailable_rooms.js
+[
+  {
+    number: '204',
+    capacity: 2,
+    nightlyRate: Decimal128('27000.00'),
+    status: 'active'
+  },
+  {
+    number: '114',
+    capacity: 2,
+    nightlyRate: Decimal128('29500.00'),
+    status: 'active'
+  },
+  {
+    number: '106',
+    capacity: 2,
+    nightlyRate: Decimal128('30000.00'),
+    status: 'active'
+  },
+  {
+    number: '109',
+    capacity: 2,
+    nightlyRate: Decimal128('30000.00'),
+    status: 'active'
+  },
+  {
+    number: '121',
+    capacity: 2,
+    nightlyRate: Decimal128('33500.00'),
+    status: 'active'
+  },
+  {
+    number: '124',
+    capacity: 2,
+    nightlyRate: Decimal128('33500.00'),
+    status: 'active'
+  },
+  {
+    number: '108',
+    capacity: 2,
+    nightlyRate: Decimal128('34500.00'),
+    status: 'active'
+  },
+  {
+    number: '105',
+    capacity: 2,
+    nightlyRate: Decimal128('35000.00'),
+    status: 'active'
+  },
+  {
+    number: '115',
+    capacity: 2,
+    nightlyRate: Decimal128('35000.00'),
+    status: 'active'
+  },
+  {
+    number: '111',
+    capacity: 2,
+    nightlyRate: Decimal128('39000.00'),
+    status: 'active'
+  }
+]

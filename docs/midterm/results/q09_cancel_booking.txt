@@ -1,0 +1,10 @@
+$ mongosh "$MONGODB_URI" --file queries/midterm/q09_cancel_booking.js
+{
+  bookingId: ObjectId('696000000000000000000007'),
+  status: 'cancelled',
+  releasedNights: [
+    ISODate('2027-06-15T00:00:00.000Z'),
+    ISODate('2027-06-16T00:00:00.000Z')
+  ],
+  modifiedRooms: 1
+}

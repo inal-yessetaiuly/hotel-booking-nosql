@@ -1,0 +1,2 @@
+$ mongoimport --uri="$MONGODB_URI" --collection=hotels --file=data/generated/hotels.json --jsonArray
+Verified in mongosh: db.hotels.countDocuments() = 20

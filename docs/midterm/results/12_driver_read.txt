@@ -1,0 +1,55 @@
+$ node app/hotel-booking.js available
+[
+  {
+    _id: ObjectId { i0: 6901760, i1: 0, i2: 0, i3: 2 },
+    number: '204',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128 {
+      bytes: Buffer(16) [Uint8Array] [
+        224, 50, 41,  0, 0, 0,
+          0,  0,  0,  0, 0, 0,
+          0,  0, 60, 48
+      ]
+    }
+  },
+  {
+    _id: ObjectId { i0: 6901760, i1: 0, i2: 0, i3: 2013 },
+    number: '114',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128 {
+      bytes: Buffer(16) [Uint8Array] [
+        112, 3, 45,  0, 0, 0,
+          0, 0,  0,  0, 0, 0,
+          0, 0, 60, 48
+      ]
+    }
+  },
+  {
+    _id: ObjectId { i0: 6901760, i1: 0, i2: 0, i3: 2005 },
+    number: '106',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128 {
+      bytes: Buffer(16) [Uint8Array] [
+        192, 198, 45,  0, 0, 0,
+          0,   0,  0,  0, 0, 0,
+          0,   0, 60, 48
+      ]
+    }
+  },
+  {
+    _id: ObjectId { i0: 6901760, i1: 0, i2: 0, i3: 2008 },
+    number: '109',
+    type: 'double',
+    capacity: 2,
+    nightlyRate: Decimal128 {
+      bytes: Buffer(16) [Uint8Array] [
+        192, 198, 45,  0, 0, 0,
+          0,   0,  0,  0, 0, 0,
+          0,   0, 60, 48
+      ]
+    }
+  }
+]
